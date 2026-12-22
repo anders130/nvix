@@ -1,7 +1,19 @@
 {
     flake.modules.extras.image = {
+        config,
+        lib,
+        ...
+    }: {
         plugins.image = {
             enable = true;
+            # image.nvim errors on require when stdout is not a tty (headless, pipes),
+            # which aborts the rest of init.lua
+            callSetup = false;
+            luaConfig.content = ''
+                if vim.uv.guess_handle(1) == "tty" then
+                    require("image").setup(${lib.nixvim.toLuaObject config.plugins.image.settings})
+                end
+            '';
             settings = {
                 backend = "kitty";
                 max_height_window_percentage.__raw = "math.huge";

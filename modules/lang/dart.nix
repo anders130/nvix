@@ -4,7 +4,6 @@
             enable = true;
             settings = {
                 lsp = {
-                    color.enabled = true;
                     capabilities.__raw = ''
                         function(config)
                             return vim.tbl_deep_extend(
@@ -34,7 +33,7 @@
         # handled by per-project dev-shell
         dependencies.flutter.enable = false;
 
-        plugins.neo-tree.settings.filesystem.filteredItems.hideByName = [".dart_tool"];
+        plugins.neo-tree.settings.filesystem.filtered_items.hide_by_name = [".dart_tool"];
 
         extraConfigLuaPost = ''
             require("telescope").load_extension("flutter")

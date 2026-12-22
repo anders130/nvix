@@ -9,7 +9,7 @@
                 };
             };
             lsp.servers.pyright.enable = true;
-            neo-tree.settings.filesystem.filteredItems.hideByName = [
+            neo-tree.settings.filesystem.filtered_items.hide_by_name = [
                 "__init__.py"
                 "__main__.py"
             ];

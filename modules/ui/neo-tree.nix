@@ -11,10 +11,10 @@
                 };
             });
             settings = {
-                usePopupsForInput = false;
-                buffers.followCurrentFile = {
+                use_popups_for_input = false;
+                buffers.follow_current_file = {
                     enabled = true;
-                    leaveDirsOpen = false;
+                    leave_dirs_open = false;
                 };
                 window = {
                     position = "right";
